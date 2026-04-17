@@ -1,0 +1,6 @@
+[
+  {"id": 1, "user_id": 1, "plate": "EK 12345", "make_model": "Tesla Model 3", "color": "White", "is_default": true},
+  {"id": 2, "user_id": 1, "plate": "AB 67890", "make_model": "VW Golf", "color": "Blue", "is_default": false},
+  {"id": 3, "user_id": 3, "plate": "CD 11223", "make_model": "Toyota Yaris", "color": "Red", "is_default": true},
+  {"id": 4, "user_id": 4, "plate": "EF 44556", "make_model": "BMW i4", "color": "Black", "is_default": true}
+]

@@ -1,0 +1,6 @@
+[
+  {"id": 1, "name": "Marte Olsen", "email": "marte@demo.parx.no", "phone": "+47 912 34 567", "role": "both", "password": "demo1234"},
+  {"id": 2, "name": "Erik Hansen", "email": "erik@demo.parx.no", "phone": "+47 923 45 678", "role": "owner", "password": "demo1234"},
+  {"id": 3, "name": "Sofie Berg", "email": "sofie@demo.parx.no", "phone": "+47 934 56 789", "role": "driver", "password": "demo1234"},
+  {"id": 4, "name": "Lars Johansen", "email": "lars@demo.parx.no", "phone": "+47 945 67 890", "role": "both", "password": "demo1234"}
+]

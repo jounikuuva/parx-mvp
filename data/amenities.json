@@ -1,0 +1,16 @@
+[
+  {"spot_id": 1, "code": "covered"},
+  {"spot_id": 1, "code": "well_lit"},
+  {"spot_id": 2, "code": "well_lit"},
+  {"spot_id": 3, "code": "ev_charging"},
+  {"spot_id": 3, "code": "well_lit"},
+  {"spot_id": 4, "code": "covered"},
+  {"spot_id": 4, "code": "surveillance"},
+  {"spot_id": 4, "code": "well_lit"},
+  {"spot_id": 5, "code": "well_lit"},
+  {"spot_id": 6, "code": "well_lit"},
+  {"spot_id": 7, "code": "well_lit"},
+  {"spot_id": 8, "code": "covered"},
+  {"spot_id": 8, "code": "garage"},
+  {"spot_id": 8, "code": "well_lit"}
+]
